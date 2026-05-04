@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FOLIO — Your Reading Universe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=JetBrains+Mono:wght@300;400;500&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NOISE OVERLAY -->
+  <div class="noise"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-mark">F</span>
+        <div class="logo-text">
+          <span class="logo-title">FOLIO</span>
+          <span class="logo-sub">reading universe</span>
+        </div>
+      </div>
+      <div class="header-stats" id="headerStats">
+        <span class="stat"><span id="totalBooks">0</span> books</span>
+        <span class="stat-divider">·</span>
+        <span class="stat"><span id="totalRead">0</span> read</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN LAYOUT -->
+  <main class="layout">
+
+    <!-- LEFT PANEL: Add Book -->
+    <section class="panel panel-add" id="addPanel">
+      <div class="panel-label">ADD TO LIST</div>
+      <div id="addBookComponent"></div>
+    </section>
+
+    <!-- CENTER PANEL: Book List -->
+    <section class="panel panel-list" id="listPanel">
+      <div class="panel-label">YOUR COLLECTION</div>
+      <div id="bookListComponent"></div>
+    </section>
+
+   <!--  
+    <section class="panel panel-ai" id="aiPanel">
+      <div class="panel-label">AI ORACLE</div>
+      <div id="geminiComponent"></div>
+    </section> -->
+
+    <!-- UNCOMMENT THE BLOCK ABOVE TO ENABLE THE GEMINI ORACLE PANEL -->
+    <!-- Make sure server.js is running: node server.js -->
+    <section class="panel panel-ai" id="aiPanel">
+      <div class="panel-label">AI ORACLE</div>
+      <div id="geminiComponent"></div>
+    </section>
+
+  </main>
+
+  <!-- SCRIPTS -->
+  <script src="components.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
